@@ -1,0 +1,15 @@
+# Секреты бота
+.env
+
+# Мусор от PyCharm и IntelliJ IDEA
+.idea/
+*.iml
+
+# Мусор от Python
+__pycache__/
+*.pyc
+
+# Мусор от Java (результаты компиляции)
+out/
+target/
+*.class
