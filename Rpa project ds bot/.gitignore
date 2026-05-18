@@ -1,0 +1,16 @@
+# Секреты и настройки
+.env
+
+# Виртуальное окружение Python
+.venv/
+venv/
+ENV/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Настройки PyCharm
+.idea/
+out/
+target/
